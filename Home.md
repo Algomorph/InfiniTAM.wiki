@@ -1,0 +1,1 @@
+Short-term roadmap & current issues can be found on the [waffle board](https://waffle.io/Algomorph/InfiniTAM)
